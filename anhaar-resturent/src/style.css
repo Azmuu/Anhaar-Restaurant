@@ -5,6 +5,10 @@
 @theme {
   --color-brand-dark: #0f172a;
   --color-brand-text: #e5e7eb;
+  --color-brand-green: #22c55e;
+  --color-brand-green-hover: #16a34a;
+  --color-sidebar-bg: #ffffff;
+  --color-sidebar-active: #22c55e;
   --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
   --font-serif: "Playfair Display", Georgia, serif;
 }
